@@ -5,8 +5,8 @@ Leitor de PDF minimalista **estilo Zathura**, 100% orientado ao teclado (**ideol
 - **Highlights** (6 cores, seleção de texto totalmente pelo teclado em modo Visual)
 - **Comentários por seleção** (destaca o trecho e anexa uma nota com marcador `[C]`)
 - **Comentários por página** (notas vinculadas à página inteira com badge `[P:N]`)
-- **Exportação real em PDF** via `pypdf` (`Highlight` + `Text` padrão ISO 32000, compatível com Okular, Evince, Zathura e Acrobat)
-- **Exportação em Markdown** (`:export-md`) e persistência automática em JSON (SHA-256)
+<!-- - **Exportação real em PDF** via `pypdf` (`Highlight` + `Text` padrão ISO 32000, compatível com Okular, Evince, Zathura e Acrobat)
+- **Exportação em Markdown** (`:export-md`) e persistência automática em JSON (SHA-256) -->
 
 ## Requisitos
 
